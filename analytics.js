@@ -14,7 +14,7 @@
   visitor types is never sent.
 */
 (function () {
-  var GA_MEASUREMENT_ID = ''; // <-- PUT YOUR REAL ID HERE, e.g. 'G-ABC123XYZ4'
+  var GA_MEASUREMENT_ID = ' G-KJJRWVMRKK'; // <-- PUT YOUR REAL ID HERE, e.g. 'G-ABC123XYZ4'
 
   var ALLOWED_EVENTS = { generate_text: 1, copy_text: 1, select_mode: 1 };
   var ALLOWED_MODES = { updown: 1, reversedflip: 1, reverse: 1, mirror: 1, fancy: 1, decode: 1 };
