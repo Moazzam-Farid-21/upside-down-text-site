@@ -3,80 +3,729 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guides — Upside Down Text Generator</title>
-<link rel="canonical" href="https://upsidedowntext.design/blog/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Guides — Upside Down Text Generator">
-<meta property="og:description" content="Guides and tips for using flipped, mirrored, and styled text.">
-<meta property="og:url" content="https://upsidedowntext.design/blog/">
-<meta property="og:site_name" content="Upside Down Text Generator">
-<meta property="og:image" content="https://upsidedowntext.design/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://upsidedowntext.design/og-image.png">
-
+<title>Upside Down Text Generator – Copy and Paste Flipped Text</title>
+<meta name="description" content="Free upside down text generator. Flip, reverse, mirror or style text, copy and paste it into Instagram, TikTok or WhatsApp, or flip it back to normal.">
+<link rel="canonical" href="https://upsidedowntext.design/">
 <link rel="icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Guides and tips for using upside down text on Instagram, TikTok, usernames, and more.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Upside Down Text Generator – Copy and Paste Flipped Text">
+<meta property="og:description" content="Free upside down text generator. Flip, reverse, mirror or style text, copy and paste it anywhere, or flip it back to normal.">
+<meta property="og:url" content="https://upsidedowntext.design/">
+<meta property="og:site_name" content="Upside Down Text Generator">
+<meta property="og:image" content="https://upsidedowntext.design/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://upsidedowntext.design/og-image.png">
+<meta name="twitter:title" content="Upside Down Text Generator – Copy and Paste Flipped Text">
+<meta name="twitter:description" content="Free upside down text generator. Flip, reverse, mirror or style text and copy it anywhere.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Upside Down Text Generator",
+  "url": "https://upsidedowntext.design/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Upside Down Text Generator",
+  "url": "https://upsidedowntext.design/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any (runs in any modern web browser)",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "browserRequirements": "Requires JavaScript"
+}
+</script>
 <style>
-  body{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;background:#f6f2e9;color:#1c1a1f;line-height:1.7;}
-  .wrap{max-width:680px;margin:0 auto;padding:48px 24px 80px;}
-  h1{font-size:32px;}
-  a{color:#9c6a1e;text-decoration:none;}
-  a:hover{text-decoration:underline;}
-  p{color:#3a362f;}
-  ul{list-style:none;padding:0;margin-top:28px;}
-  li{padding:18px 0;border-top:1px solid #d8cfb9;}
-  li:last-child{border-bottom:1px solid #d8cfb9;}
-  li a{font-size:19px;display:block;color:#1c1a1f;}
-  li p{margin:6px 0 0;font-size:14px;color:#6b6455;}
-  footer{margin-top:60px;padding-top:20px;border-top:1px solid #d8cfb9;font-size:13px;color:#8a8371;}
+  :root{
+    --ink:#1c1a1f;
+    --paper:#f6f2e9;
+    --paper-dim:#ece5d6;
+    --gold:#c98a2c;
+    --gold-deep:#7a5216;
+    --line:#d8cfb9;
+    --card:#ffffff;
+    --muted:#6b6455;
+    --body-text:#3a362f;
+  }
+  :root[data-theme="dark"]{
+    --ink:#f2ede1;
+    --paper:#171519;
+    --paper-dim:#211e24;
+    --gold:#e0a94a;
+    --gold-deep:#f0c479;
+    --line:#39343c;
+    --card:#211e24;
+    --muted:#8f8878;
+    --body-text:#c9c2b2;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{scroll-padding-top:env(safe-area-inset-top,0px);}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+    line-height:1.6;
+    padding-bottom:60px;
+    padding-top:env(safe-area-inset-top,0px);
+    transition:background .2s,color .2s;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+  header{padding:48px 0 16px;position:relative;}
+  .theme-toggle{
+    position:absolute;top:48px;right:24px;
+    background:var(--card);border:1px solid var(--line);
+    width:44px;height:44px;border-radius:50%;
+    cursor:pointer;font-size:16px;color:var(--ink);
+  }
+  .kicker{
+    font-family:Georgia,serif;font-style:italic;color:var(--gold-deep);
+    font-size:17px;margin:0 0 6px;transform:rotate(180deg);display:inline-block;
+  }
+  h1{font-size:38px;margin:0 0 14px;line-height:1.15;letter-spacing:-0.01em;}
+  .lede{font-size:18px;max-width:56ch;color:var(--body-text);}
 
-  a:focus-visible,button:focus-visible{outline:2px solid var(--gold-deep,#9c6a1e);outline-offset:2px;}
-  .skip-link{position:absolute;left:-9999px;top:0;background:#c98a2c;color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 4px 0;font-size:14px;}
-  .skip-link:focus{left:0;}
-  .sitenav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #d8cfb9;margin-bottom:8px;flex-wrap:wrap;gap:10px;}
-  .sitenav-brand{font-family:Georgia,serif;font-weight:bold;font-size:17px;color:#1c1a1f;letter-spacing:-0.01em;text-decoration:none;}
+  .tool{margin-top:28px;background:var(--paper-dim);border:1px solid var(--line);border-radius:4px;padding:24px;}
+  label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px;}
+  textarea{
+    width:100%;min-height:110px;font-family:inherit;font-size:19px;padding:14px;
+    border:1px solid var(--line);border-radius:3px;background:var(--card);color:var(--ink);resize:vertical;
+  }
+  textarea:focus{outline:2px solid var(--gold);outline-offset:1px;}
+
+  .modes{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;}
+  .mode{background:var(--card);border:1px solid var(--line);color:var(--muted);font-family:inherit;font-size:13px;padding:8px 14px;border-radius:20px;cursor:pointer;}
+  .mode.active{background:var(--gold);border-color:var(--gold);color:#1c1a1f;font-weight:600;}
+
+  .divider{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--gold-deep);font-size:13px;}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line);}
+
+  .output-box{position:relative;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:14px;min-height:64px;}
+  #output{font-size:22px;word-wrap:break-word;min-height:24px;color:var(--ink);}
+  #output:empty::before{content:"Your text appears here…";color:var(--muted);font-style:italic;}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px;flex-wrap:wrap;}
+  .count{font-size:13px;color:var(--muted);}
+  button{font-family:inherit;font-size:15px;font-weight:600;background:var(--gold);color:#1c1a1f;border:none;padding:10px 18px;border-radius:3px;cursor:pointer;}
+  button:hover{filter:brightness(0.92);}
+  button.ghost{background:transparent;color:var(--gold-deep);border:1px solid var(--gold-deep);}
+  button.ghost:hover{background:var(--gold);color:#1c1a1f;border-color:var(--gold);}
+  .copied{color:#3a7a4a;font-size:13px;margin-left:8px;}
+  :root[data-theme="dark"] .copied{color:#7fd99a;}
+
+  .fancy-list{display:none;flex-direction:column;gap:8px;}
+  .fancy-list.visible{display:flex;}
+  .fancy-row{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    background:var(--card);border:1px solid var(--line);border-radius:3px;padding:10px 14px;
+  }
+  .fancy-text{font-size:18px;word-break:break-word;color:var(--ink);}
+  .fancy-name{font-size:11px;color:var(--muted);display:block;margin-bottom:2px;text-transform:uppercase;letter-spacing:.04em;}
+  .fancy-copy{font-size:12px;padding:6px 12px;flex-shrink:0;min-width:64px;}
+  .fancy-copy.just-copied,.fancy-copy.just-copied:disabled{background:#3a7a4a;color:#fff;opacity:1;}
+
+  section.content{margin-top:56px;}
+  section.content h2{font-size:24px;margin:0 0 10px;}
+  section.content p{color:var(--body-text);max-width:64ch;}
+  .faq-item{margin-bottom:20px;}
+  .faq-item h3{font-size:17px;margin:0 0 4px;}
+  .faq-item p{margin:0;color:var(--body-text);}
+  footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);}
+  footer a{color:var(--gold-deep);}
+  ul.uses{padding-left:20px;color:var(--body-text);}
+  ul.uses li{margin-bottom:6px;}
+  .sitenav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);}
+  .ad-zone:empty{display:none;}
+  .sitenav-brand{font-family:Georgia,serif;font-weight:bold;font-size:17px;color:var(--ink);letter-spacing:-0.01em;}
   .sitenav-links{display:flex;gap:20px;flex-wrap:wrap;}
-  .sitenav-links a{font-size:14px;color:#6b6455;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px;}
-  .sitenav-links a:hover{color:#9c6a1e;border-bottom-color:#9c6a1e;}
-  .sitenav-links a[aria-current="page"]{color:#1c1a1f;font-weight:bold;}
+  .sitenav-links a{font-size:14px;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px;}
+  .sitenav-links a:hover{color:var(--gold-deep);border-bottom-color:var(--gold-deep);}
+  .sitenav-links a[aria-current="page"]{color:var(--ink);font-weight:bold;}
+  .ad-zone{margin:32px 0;}
+  .table-scroll{overflow-x:auto;}
+  .ex-table{width:100%;border-collapse:collapse;font-size:15px;}
+  .ex-table th,.ex-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);}
+  .ex-table th{color:var(--muted);font-weight:normal;font-size:13px;}
+  .ex-table td{color:var(--body-text);}
+  .ex-table td.flipped{font-size:18px;color:var(--ink);}
+  ol.steps{padding-left:22px;color:var(--body-text);}
+  ol.steps li{margin-bottom:6px;}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--gold);color:#1c1a1f;font-weight:600;
+    padding:10px 16px;z-index:100;border-radius:0 0 4px 0;font-size:14px;
+  }
+  .skip-link:focus{left:0;}
+  a:focus-visible,button:focus-visible,textarea:focus-visible{
+    outline:2px solid var(--gold-deep);outline-offset:2px;
+  }
+  .visually-hidden{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+  @media (max-width:480px){
+    .mode{padding:10px 14px;font-size:14px;}
+    .theme-toggle{width:44px;height:44px;}
+    button{padding:12px 18px;}
+    .fancy-row{flex-direction:column;align-items:flex-start;}
+    .fancy-copy{align-self:flex-end;}
+  }
+  .input-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;}
+  .input-head label{margin-bottom:0;}
+  button.small{font-size:13px;padding:6px 14px;}
+  .examples{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted);}
+  button.chip{background:var(--card);color:var(--gold-deep);border:1px solid var(--line);font-size:13px;font-weight:500;padding:6px 12px;border-radius:16px;}
+  button.chip:hover{border-color:var(--gold-deep);filter:none;}
+  .paste-hint{font-size:13px;color:var(--muted);}
+  @media (max-width:480px){
+    button.chip,button.small{padding:10px 14px;}
+  }
 </style>
 </head>
 <body>
-<a href="#main" class="skip-link">Skip to content</a>
+<a href="#input" class="skip-link">Skip to the text tool</a>
 <div class="wrap">
   <nav class="sitenav">
-    <a href="/" class="sitenav-brand">Upside Down Text</a>
+    <span class="sitenav-brand">Upside Down Text</span>
     <div class="sitenav-links">
-      <a href="/">Tool</a>
-      <a href="/blog/" aria-current="page">Guides</a>
+      <a href="/" aria-current="page">Tool</a>
+      <a href="/blog/">Guides</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
     </div>
   </nav>
-  <p><a href="/">← Back to the generator</a></p>
-  <h1 id="main">Guides</h1>
-  <p>Short, practical guides on using flipped text well — where it works, what breaks, and how to use it without looking spammy.</p>
-  <ul>
-    <li><a href="/how-to-type-upside-down">How to Type Upside Down: 4 Ways That Actually Work</a><p>Copy-paste text, rotated text boxes, CSS, and the ¿ and ¡ keyboard shortcuts.</p></li>
-    <li><a href="/upside-down-alphabet">Upside Down Alphabet: Letters, Numbers and Symbols to Copy</a><p>A full reference chart with one-click copy for every character.</p></li>
-    <li><a href="/blog/upside-down-text-instagram-bio">How to Use Upside Down Text in Your Instagram Bio</a><p>What actually works in a 150-character bio, and what breaks.</p></li>
-    <li><a href="/blog/upside-down-text-tiktok-captions">Upside Down Text for TikTok Captions and Comments</a><p>Using flipped text to stand out in a fast-scrolling feed.</p></li>
-    <li><a href="/blog/upside-down-text-boxes-not-showing">Why Upside Down Text Shows Boxes Instead of Letters</a><p>The Unicode reason some flipped characters don't render — and the fix.</p></li>
-    <li><a href="/blog/upside-down-text-usernames">Does Upside Down Text Work in Usernames?</a><p>Platform by platform: where flipped characters are allowed and where they aren't.</p></li>
-    <li><a href="/blog/upside-down-text-messages-to-copy">Best Upside Down Text Messages to Copy and Paste</a><p>Ready-made lines for bios, captions, and texts to friends.</p></li>
-    <li><a href="/blog/upside-down-vs-mirrored-text">Upside Down Text vs. Mirrored Text: What's the Difference?</a><p>Two different transformations that get confused constantly.</p></li>
-    <li><a href="/blog/how-upside-down-text-unicode-works">The Unicode Explanation for How Upside Down Text Works</a><p>A closer look at where the flipped characters actually come from.</p></li>
-    <li><a href="/blog/upside-down-text-party-invitations">Flipped Text for Party Invitations and Gift Tags</a><p>Creative ways to use it on printed cards and tags.</p></li>
-    <li><a href="/blog/upside-down-text-prank-friend">Fun Ways to Prank-Text a Friend with Flipped Text</a><p>Harmless, low-effort ways to confuse a friend for a second.</p></li>
-    <li><a href="/blog/upside-down-text-whatsapp-imessage">Using Upside Down Text in WhatsApp and iMessage</a><p>Notification previews, group chats, and formatting quirks.</p></li>
-    <li><a href="/blog/reverse-text-vs-reversed-flip-text">Reverse Text vs. Reversed Flip Text: The Real Difference</a><p>Two similarly-named modes that produce very different results.</p></li>
-    <li><a href="/blog/how-to-write-mirror-text">How to Write Mirror Text (and Read It in a Mirror)</a><p>The da Vinci technique, and how to actually test it.</p></li>
-  </ul>
-  <footer>© <span id="year"></span> Upside Down Text Generator · <a href="/">Home</a> · <a href="/about">About</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a> · <a href="/contact">Contact</a></footer>
+  <header>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <p class="kicker">ǝpᴉsdn uʍop</p>
+    <h1>Upside Down Text Generator</h1>
+    <p class="lede">Type or paste your text and turn it upside down instantly. Switch tabs to reverse it, mirror it or style it, or to flip upside down text back to normal. The result is plain Unicode text that you can copy and paste into bios, messages and posts. It is free and needs no sign-up.</p>
+  </header>
+
+  <div class="tool">
+    <div class="input-head">
+      <label for="input">Type your text</label>
+      <button class="ghost small" id="pasteBtn" type="button">Paste</button>
+    </div>
+    <textarea id="input" placeholder="Type something here…" aria-describedby="count" maxlength="5000"></textarea>
+
+    <div class="examples">
+      <span class="examples-label">Try:</span>
+      <button class="chip" type="button" data-example="Hello world">Hello world</button>
+      <button class="chip" type="button" data-example="Good morning">Good morning</button>
+      <button class="chip" type="button" data-example="Happy birthday">Happy birthday</button>
+      <span class="paste-hint" id="pasteHint" role="status" aria-live="polite"></span>
+    </div>
+
+    <div class="modes" role="tablist" aria-label="Transformation mode">
+      <button class="mode active" role="tab" aria-selected="true" aria-controls="resultRegion" data-mode="updown" type="button">Upside Down</button>
+      <button class="mode" role="tab" aria-selected="false" aria-controls="resultRegion" data-mode="reversedflip" type="button">Reversed Flip</button>
+      <button class="mode" role="tab" aria-selected="false" aria-controls="resultRegion" data-mode="reverse" type="button">Reverse Text</button>
+      <button class="mode" role="tab" aria-selected="false" aria-controls="resultRegion" data-mode="mirror" type="button">Mirror Text</button>
+      <button class="mode" role="tab" aria-selected="false" aria-controls="resultRegion" data-mode="fancy" type="button">Fancy Fonts</button>
+      <button class="mode" role="tab" aria-selected="false" aria-controls="resultRegion" data-mode="decode" type="button">Flip Back</button>
+    </div>
+
+    <div class="divider" id="dividerLabel">flips upside down into</div>
+
+    <div id="resultRegion" role="tabpanel">
+      <div class="output-box" id="singleOutputBox">
+        <div id="output"></div>
+      </div>
+      <div class="fancy-list" id="fancyList"></div>
+    </div>
+
+    <p class="visually-hidden" id="srStatus" aria-live="polite" role="status"></p>
+
+    <div class="row">
+      <span class="count" id="count">0 characters</span>
+      <div>
+        <button class="ghost" id="clearBtn" type="button">Clear</button>
+        <button id="copyBtn" type="button">Copy</button>
+        <span class="copied" id="copiedMsg" role="status" aria-live="polite" style="display:none;">Copied!</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- AD ZONE 1: primary placement. Sits below the tool, above the article content —
+       high visibility without ever overlapping the textarea, mode buttons, or copy button.
+       After AdSense approval, paste your <ins class="adsbygoogle">...</ins> unit inside this div. -->
+  <div class="ad-zone" id="ad-zone-1"></div>
+
+  <section class="content">
+    <h2>How to turn text upside down</h2>
+    <ol class="steps">
+      <li>Type or paste your text into the box above. You can use the Paste button, or click one of the examples to see how it works.</li>
+      <li>Choose a tab. Upside Down is the classic effect. Reverse Text, Mirror Text, Fancy Fonts and Flip Back are explained below.</li>
+      <li>Press Copy and paste the result into a bio, caption, message or document. Fancy Fonts has a separate Copy button for each style.</li>
+    </ol>
+    <p>The result updates as you type, and nothing you enter is sent to a server.</p>
+  </section>
+
+  <section class="content">
+    <h2>Examples</h2>
+    <div class="table-scroll"><table class="ex-table">
+      <thead><tr><th scope="col">You type</th><th scope="col">Upside Down</th><th scope="col">Mirror Text</th></tr></thead>
+      <tbody>
+        <tr><td>hello</td><td class="flipped">oןןǝɥ</td><td class="flipped">ollɘʜ</td></tr>
+        <tr><td>Hello World</td><td class="flipped">pןɹoM oןןǝH</td><td class="flipped">blɿoW ollɘH</td></tr>
+        <tr><td>Good morning</td><td class="flipped">ƃuᴉuɹoɯ poo⅁</td><td class="flipped">ǫninɿom booG</td></tr>
+        <tr><td>I love you</td><td class="flipped">noʎ ǝʌoן I</td><td class="flipped">uoy ɘvol I</td></tr>
+      </tbody>
+    </table></div>
+    <p>These were made with this tool. Upside Down turns the letters and reverses the order, so the last letter you type comes first and the line reads correctly when you turn the screen around.</p>
+  </section>
+
+  <section class="content">
+    <h2>What each tab does</h2>
+    <ul class="uses">
+      <li><strong>Upside Down</strong> rotates each letter 180° and reverses the order.</li>
+      <li><strong>Reversed Flip</strong> rotates the letters but keeps your original order.</li>
+      <li><strong>Reverse Text</strong> only reverses the order of the characters. The letters are untouched.</li>
+      <li><strong>Mirror Text</strong> reflects each letter left to right and reverses the order, as a mirror would. Some letters have no true mirror image in Unicode, so see the limits below.</li>
+      <li><strong>Fancy Fonts</strong> shows nine decorative styles at once, including bold, italic, script, double-struck, circled, small caps, strikethrough and underline.</li>
+      <li><strong>Flip Back</strong> turns upside down text made with this tool back into normal text.</li>
+    </ul>
+  </section>
+
+  <section class="content">
+    <h2>How it works, and why it is not a font</h2>
+    <p>Flipped text is not an image and it is not a font. Unicode contains characters that look like other letters turned around, many of them from the International Phonetic Alphabet plus a few math and symbol characters. The tool swaps each character you type for one of these lookalikes, so the result is real text that you can copy and paste. People often search for an upside down font, but nothing needs to be installed: any app whose font can draw those characters will show them. The <a href="/blog/how-upside-down-text-unicode-works">Unicode guide</a> explains where the characters come from.</p>
+    <p>Need one letter, number or symbol instead of a whole sentence? The <a href="/upside-down-alphabet">upside down alphabet chart</a> lists each one with a one-click copy button. For ready-made lines, see <a href="/blog/upside-down-text-messages-to-copy">upside down messages to copy and paste</a>, or read <a href="/how-to-type-upside-down">how to type upside down on any device</a> if you want to rotate text in Word, Slides or CSS instead.</p>
+  </section>
+
+  <section class="content">
+    <h2>What it can and cannot do</h2>
+    <ul class="uses">
+      <li><strong>Upside Down:</strong> every letter and digit has an entry, but some look the same when turned around (o, s, x, z, H, I, N, O, S, X, Z, 0 and 8), so they appear unchanged. B, D, K and 5 have no suitable Unicode character and also stay as typed. The numbers 2, 4 and 7 use lookalike symbols from other scripts, and a few other characters, such as Q, are only approximate.</li>
+      <li><strong>Mirror Text:</strong> 14 lowercase letters (a, b, c, d, e, f, g, h, k, p, q, r, s, t) are swapped for mirror-image lookalikes, and some of those are approximate. Among capitals only C, E, J, N, R and S change, and numbers are not mirrored. Everything else stays as typed, so Mirror Text works best on short lowercase words.</li>
+      <li><strong>Emoji, accented letters and other writing systems</strong> such as Arabic, Hindi or Chinese pass through unchanged.</li>
+      <li><strong>Display depends on the app and its font.</strong> If you see an empty box (□), that app cannot draw the character. Some apps also limit special characters in usernames.</li>
+      <li><strong>Accessibility:</strong> screen readers may read flipped text letter by letter or skip it, and a search may not match it to the normal spelling. Do not use it for anything essential, such as contact details, instructions or links.</li>
+    </ul>
+  </section>
+
+  <section class="content">
+    <h2>Where people use flipped and styled text</h2>
+    <ul class="uses">
+      <li><strong>Social media bios and captions.</strong> A flipped or styled line can stand out. Instagram bios have a 150-character limit, so keep it short.</li>
+      <li><strong>Messages and pranks.</strong> A flipped message looks like a glitch for a moment, then the joke lands.</li>
+      <li><strong>Display names.</strong> These often accept styled characters, while permanent usernames and handles are usually stricter.</li>
+      <li><strong>Printed cards and gift tags.</strong> Flipped lines add a playful touch to invitations and labels.</li>
+    </ul>
+  </section>
+
+  <section class="content">
+    <h2>Popular guides</h2>
+    <ul class="uses">
+      <li><a href="/how-to-type-upside-down">How to type upside down: four ways that work</a></li>
+      <li><a href="/upside-down-alphabet">Upside down alphabet: letters, numbers and symbols to copy</a></li>
+      <li><a href="/blog/upside-down-text-instagram-bio">How to use upside down text in your Instagram bio</a></li>
+      <li><a href="/blog/upside-down-text-usernames">Does upside down text work in usernames?</a></li>
+      <li><a href="/blog/upside-down-vs-mirrored-text">Upside down text vs. mirrored text</a></li>
+      <li><a href="/blog/upside-down-text-boxes-not-showing">Why upside down text shows boxes instead of letters</a></li>
+    </ul>
+  </section>
+
+  <section class="content">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-item">
+      <h3>Does upside down text work on Instagram, Facebook and TikTok?</h3>
+      <p>It is ordinary Unicode text, so it generally pastes into bios, captions and messages on these and most other apps. We have not tested every app version. If you see an empty box (□), that app's font cannot draw the character.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Will it work for capital letters and numbers?</h3>
+      <p>Mostly. Every capital letter and digit has an entry, but some look the same when turned around, and B, D, K and 5 have no suitable Unicode character, so they stay as typed. See "What it can and cannot do" above for the full list.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I use it in a username?</h3>
+      <p>Often in a display name, but permanent usernames and handles are usually limited to basic letters, numbers, periods and underscores. Rules differ by app and change over time, so check the app's current rules. See <a href="/blog/upside-down-text-usernames">does upside down text work in usernames</a>.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is this an upside down font?</h3>
+      <p>No. It is made of Unicode characters that resemble upside down letters, so there is nothing to download or install. You copy the result and paste it where you need it.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I flip upside down text back to normal?</h3>
+      <p>Open the Flip Back tab and paste the flipped text into the box. It reverses the mapping this tool uses, so it works best on text made with the Upside Down tab.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What is the difference between the tabs?</h3>
+      <p>Upside Down rotates the letters and reverses the order. Reversed Flip rotates the letters but keeps the order. Reverse Text only reorders the characters. Mirror Text reflects the letters and reverses the order. Fancy Fonts gives decorative styles, and Flip Back undoes Upside Down. See <a href="/blog/upside-down-vs-mirrored-text">upside down text vs. mirrored text</a> for a side-by-side comparison.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is my text stored or sent anywhere?</h3>
+      <p>No. The text you type is processed in your browser and is not sent to our servers. See the <a href="/privacy">privacy policy</a> for details.</p>
+    </div>
+  </section>
+
+  <!-- AD ZONE 2: secondary placement, after the FAQ and before the footer.
+       Good for a second unit once you have traffic to justify it — never place a third
+       unit on this page, since more than two ads on a single-tool page reads as
+       ad-heavy/content-light to both visitors and Google's quality reviewers. -->
+  <div class="ad-zone" id="ad-zone-2"></div>
+
+  <footer>
+    <p>© <span id="year"></span> Upside Down Text Generator · <a href="/blog/">Guides</a> · <a href="/about">About</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a> · <a href="/contact">Contact</a></p>
+  </footer>
 </div>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<script src="/analytics.js" defer></script>
+<script>
+/* ---------- Character maps for simple modes ---------- */
+const upsideMap = {
+  a:'ɐ', b:'q', c:'ɔ', d:'p', e:'ǝ', f:'ɟ', g:'ƃ', h:'ɥ', i:'ᴉ', j:'ɾ',
+  k:'ʞ', l:'ן', m:'ɯ', n:'u', o:'o', p:'d', q:'b', r:'ɹ', s:'s', t:'ʇ',
+  u:'n', v:'ʌ', w:'ʍ', x:'x', y:'ʎ', z:'z',
+  A:'∀', B:'B', C:'Ɔ', D:'D', E:'Ǝ', F:'Ⅎ', G:'⅁', H:'H', I:'I', J:'ſ',
+  K:'K', L:'˥', M:'W', N:'N', O:'O', P:'Ԁ', Q:'Ό', R:'ᴚ', S:'S', T:'⊥',
+  U:'∩', V:'Λ', W:'M', X:'X', Y:'⅄', Z:'Z',
+  '0':'0','1':'Ɩ','2':'ᄅ','3':'Ɛ','4':'ㄣ','5':'5','6':'9','7':'Ɫ','8':'8','9':'6',
+  '.':'˙', ',':"'", "'":',', '"':'„', '?':'¿', '!':'¡',
+  '(':')', ')':'(', '[':']', ']':'[', '{':'}', '}':'{',
+  '<':'>', '>':'<', '&':'⅋', '_':'‾', ';':'؛'
+};
+const mirrorMap = {
+  a:'ɒ', b:'d', c:'ɔ', d:'b', e:'ɘ', f:'ʇ', g:'ǫ', h:'ʜ', i:'i', j:'j',
+  k:'ʞ', l:'l', m:'m', n:'n', o:'o', p:'q', q:'p', r:'ɿ', s:'ƨ', t:'ƚ',
+  u:'u', v:'v', w:'w', x:'x', y:'y', z:'z',
+  C:'Ɔ', E:'Ǝ', J:'Ⴑ', N:'И', R:'Я', S:'Ƨ',
+  '(':')', ')':'(', '[':']', ']':'[', '{':'}', '}':'{',
+  '<':'>', '>':'<', '/':'\\', '\\':'/'
+};
+
+/* Inverse of the upside-down mapping, used by the Flip Back tab. */
+const unflipMap = {};
+Object.keys(upsideMap).forEach(k => { unflipMap[upsideMap[k]] = k; });
+
+/* Split text into whole characters. Plain split('') cuts emoji and accented
+   letters in half, which corrupts them when the order is reversed. */
+function chars(str){
+  if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+    return Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(str), s => s.segment);
+  }
+  return Array.from(str);
+}
+
+function simpleTransform(str, mode){
+  switch(mode){
+    case 'decode':
+      return chars(str).reverse().map(ch => unflipMap[ch] !== undefined ? unflipMap[ch] : ch).join('');
+    case 'updown':
+      return chars(str).reverse().map(ch => upsideMap[ch] !== undefined ? upsideMap[ch] : ch).join('');
+    case 'reversedflip':
+      return chars(str).map(ch => upsideMap[ch] !== undefined ? upsideMap[ch] : ch).join('');
+    case 'reverse':
+      return chars(str).reverse().join('');
+    case 'mirror':
+      return chars(str).reverse().map(ch => mirrorMap[ch] !== undefined ? mirrorMap[ch] : ch).join('');
+    default:
+      return str;
+  }
+}
+
+/* ---------- Fancy font styles ---------- */
+function convertBlock(str, upperBase, lowerBase, digitBase, upperEx, lowerEx){
+  upperEx = upperEx || {}; lowerEx = lowerEx || {};
+  return str.split('').map(ch => {
+    const code = ch.charCodeAt(0);
+    if(ch >= 'A' && ch <= 'Z') return upperEx[ch] || String.fromCodePoint(upperBase + (code - 65));
+    if(ch >= 'a' && ch <= 'z') return lowerEx[ch] || String.fromCodePoint(lowerBase + (code - 97));
+    if(digitBase && ch >= '0' && ch <= '9') return String.fromCodePoint(digitBase + (code - 48));
+    return ch;
+  }).join('');
+}
+
+const smallCapsMap = {a:'ᴀ',b:'ʙ',c:'ᴄ',d:'ᴅ',e:'ᴇ',f:'ꜰ',g:'ɢ',h:'ʜ',i:'ɪ',j:'ᴊ',k:'ᴋ',l:'ʟ',m:'ᴍ',n:'ɴ',o:'ᴏ',p:'ᴘ',q:'ǫ',r:'ʀ',s:'s',t:'ᴛ',u:'ᴜ',v:'ᴠ',w:'ᴡ',x:'x',y:'ʏ',z:'ᴢ'};
+
+function circled(str){
+  return str.split('').map(ch => {
+    const code = ch.charCodeAt(0);
+    if(ch >= 'A' && ch <= 'Z') return String.fromCodePoint(0x24B6 + (code - 65));
+    if(ch >= 'a' && ch <= 'z') return String.fromCodePoint(0x24D0 + (code - 97));
+    if(ch === '0') return '\u24EA';
+    if(ch >= '1' && ch <= '9') return String.fromCodePoint(0x2460 + (code - 49));
+    return ch;
+  }).join('');
+}
+function smallCaps(str){
+  return str.split('').map(ch => {
+    const lower = ch.toLowerCase();
+    return smallCapsMap[lower] !== undefined ? smallCapsMap[lower] : ch;
+  }).join('');
+}
+function withCombining(str, mark){
+  return chars(str).map(ch => /^\s$/.test(ch) ? ch : ch + mark).join('');
+}
+
+const fancyStyles = [
+  {name:'Bold', fn: s => convertBlock(s, 0x1D400, 0x1D41A, 0x1D7CE)},
+  {name:'Italic', fn: s => convertBlock(s, 0x1D434, 0x1D44E, null, {}, {h:'\u210E'})},
+  {name:'Bold Italic', fn: s => convertBlock(s, 0x1D468, 0x1D482, null)},
+  {name:'Script', fn: s => convertBlock(s, 0x1D49C, 0x1D4B6, null,
+      {B:'\u212C',E:'\u2130',F:'\u2131',H:'\u210B',I:'\u2110',L:'\u2112',M:'\u2133',R:'\u211B'},
+      {e:'\u212F',g:'\u210A',o:'\u2134'})},
+  {name:'Double-Struck', fn: s => convertBlock(s, 0x1D538, 0x1D552, 0x1D7D8,
+      {C:'\u2102',H:'\u210D',N:'\u2115',P:'\u2119',Q:'\u211A',R:'\u211D',Z:'\u2124'}, {})},
+  {name:'Circled', fn: circled},
+  {name:'Small Caps', fn: smallCaps},
+  {name:'Strikethrough', fn: s => withCombining(s, '\u0336')},
+  {name:'Underline', fn: s => withCombining(s, '\u0332')}
+];
+
+/* ---------- Wiring ---------- */
+const modeLabels = {
+  updown: 'flips upside down into',
+  reversedflip: 'flips (same order) into',
+  reverse: 'reverses into',
+  mirror: 'mirrors into',
+  fancy: 'styles into',
+  decode: 'flips back into'
+};
+
+const input = document.getElementById('input');
+const output = document.getElementById('output');
+const singleOutputBox = document.getElementById('singleOutputBox');
+const fancyList = document.getElementById('fancyList');
+const count = document.getElementById('count');
+const copyBtn = document.getElementById('copyBtn');
+const clearBtn = document.getElementById('clearBtn');
+const copiedMsg = document.getElementById('copiedMsg');
+const dividerLabel = document.getElementById('dividerLabel');
+const modeButtons = document.querySelectorAll('.mode');
+let currentMode = 'updown';
+
+/* Analytics hook: does nothing unless /analytics.js is configured with a real
+   Measurement ID. Only the tab name is ever sent, never the user's text. */
+function track(name, params){
+  try { if (window.siteTrack) window.siteTrack(name, params || {}); } catch (e) {}
+}
+
+function copyText(text, btn){
+  if(!text) return;
+
+  // When a specific button triggered the copy (the 9 Fancy Fonts buttons),
+  // flash feedback on THAT button itself, right where the user is looking.
+  const flashButton = () => {
+    if (!btn) return;
+    const original = btn.textContent;
+    btn.textContent = 'Copied!';
+    btn.classList.add('just-copied');
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = original;
+      btn.classList.remove('just-copied');
+      btn.disabled = false;
+    }, 1200);
+  };
+  const onCopied = () => {
+    copiedMsg.textContent = 'Copied!';
+    copiedMsg.style.display = 'inline';
+    setTimeout(() => copiedMsg.style.display = 'none', 1500);
+    flashButton();
+    track('copy_text', { mode: currentMode });
+  };
+  const onFailed = () => {
+    copiedMsg.textContent = 'Could not copy. Select the text and copy it manually.';
+    copiedMsg.style.display = 'inline';
+    setTimeout(() => { copiedMsg.style.display = 'none'; copiedMsg.textContent = 'Copied!'; }, 3500);
+  };
+  const fallbackCopy = () => {
+    let ok = false;
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) { ok = false; }
+    if (ok) onCopied(); else onFailed();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(onCopied).catch(fallbackCopy);
+  } else {
+    fallbackCopy();
+  }
+}
+
+function renderFancyList(val){
+  // Built entirely with createElement/textContent — generated text is user
+  // input and must never be interpreted as HTML, regardless of transform mode.
+  while (fancyList.firstChild) fancyList.removeChild(fancyList.firstChild);
+  fancyStyles.forEach(style => {
+    const text = val ? style.fn(val) : '';
+
+    const row = document.createElement('div');
+    row.className = 'fancy-row';
+
+    const textWrap = document.createElement('div');
+    const nameSpan = document.createElement('span');
+    nameSpan.className = 'fancy-name';
+    nameSpan.textContent = style.name;
+    const textSpan = document.createElement('span');
+    textSpan.className = 'fancy-text';
+    if (text) {
+      textSpan.textContent = text;
+    } else {
+      textSpan.textContent = '—';
+      textSpan.style.color = 'var(--muted)';
+      textSpan.style.fontStyle = 'italic';
+    }
+    textWrap.appendChild(nameSpan);
+    textWrap.appendChild(document.createElement('br'));
+    textWrap.appendChild(textSpan);
+
+    const btn = document.createElement('button');
+    btn.className = 'fancy-copy';
+    btn.type = 'button';
+    btn.textContent = 'Copy';
+    btn.setAttribute('aria-label', 'Copy ' + style.name + ' style text');
+    btn.disabled = !text;
+    btn.addEventListener('click', () => copyText(text, btn));
+
+    row.appendChild(textWrap);
+    row.appendChild(btn);
+    fancyList.appendChild(row);
+  });
+}
+
+function update(){
+  const val = input.value;
+  const words = val.trim() ? val.trim().split(/\s+/).length : 0;
+  const charTotal = Array.from(val).length;
+  count.textContent = charTotal + ' character' + (charTotal === 1 ? '' : 's') + ' · ' + words + ' word' + (words === 1 ? '' : 's');
+  if(currentMode === 'fancy'){
+    singleOutputBox.style.display = 'none';
+    fancyList.classList.add('visible');
+    copyBtn.style.display = 'none';
+    renderFancyList(val);
+  } else {
+    singleOutputBox.style.display = '';
+    fancyList.classList.remove('visible');
+    copyBtn.style.display = '';
+    output.textContent = simpleTransform(val, currentMode);
+  }
+  scheduleStatusAnnouncement();
+}
+
+/* Debounce screen-reader announcements so results are read out once typing
+   pauses, rather than on every keystroke (which would be overwhelming). */
+const srStatus = document.getElementById('srStatus');
+let srTimer = null;
+function scheduleStatusAnnouncement(){
+  clearTimeout(srTimer);
+  srTimer = setTimeout(() => {
+    if(currentMode === 'fancy'){
+      srStatus.textContent = input.value ? 'Fancy font styles updated below.' : '';
+    } else {
+      srStatus.textContent = output.textContent ? 'Result: ' + output.textContent : '';
+    }
+  }, 700);
+}
+
+let generateTimer = null;
+input.addEventListener('input', () => {
+  update();
+  clearTimeout(generateTimer);
+  if (input.value.trim()) {
+    generateTimer = setTimeout(() => track('generate_text', { mode: currentMode }), 1500);
+  }
+});
+
+function activateMode(btn){
+  modeButtons.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); b.tabIndex = -1; });
+  btn.classList.add('active');
+  btn.setAttribute('aria-selected', 'true');
+  btn.tabIndex = 0;
+  currentMode = btn.dataset.mode;
+  dividerLabel.textContent = modeLabels[currentMode];
+  dividerLabel.style.display = currentMode === 'fancy' ? 'none' : 'flex';
+  input.placeholder = currentMode === 'decode' ? 'Paste upside down text here to flip it back…' : 'Type something here…';
+  update();
+}
+
+const modeButtonList = Array.from(modeButtons);
+modeButtonList.forEach((btn, i) => {
+  btn.tabIndex = btn.classList.contains('active') ? 0 : -1;
+
+  btn.addEventListener('click', () => { activateMode(btn); track('select_mode', { mode: currentMode }); });
+
+  // Standard ARIA tabs keyboard pattern: Left/Right (and Home/End) move focus
+  // and activate the tab, matching how native tab widgets behave.
+  btn.addEventListener('keydown', (e) => {
+    let targetIndex = null;
+    if (e.key === 'ArrowRight') targetIndex = (i + 1) % modeButtonList.length;
+    else if (e.key === 'ArrowLeft') targetIndex = (i - 1 + modeButtonList.length) % modeButtonList.length;
+    else if (e.key === 'Home') targetIndex = 0;
+    else if (e.key === 'End') targetIndex = modeButtonList.length - 1;
+    if (targetIndex !== null) {
+      e.preventDefault();
+      const target = modeButtonList[targetIndex];
+      activateMode(target);
+      track('select_mode', { mode: currentMode });
+      target.focus();
+    }
+  });
+});
+
+copyBtn.addEventListener('click', () => copyText(output.textContent));
+
+/* Paste button: reads the clipboard when the browser allows it. */
+const pasteBtn = document.getElementById('pasteBtn');
+const pasteHint = document.getElementById('pasteHint');
+let pasteTimer = null;
+function showPasteHint(msg){
+  pasteHint.textContent = msg;
+  clearTimeout(pasteTimer);
+  pasteTimer = setTimeout(() => { pasteHint.textContent = ''; }, 5000);
+}
+pasteBtn.addEventListener('click', async () => {
+  try {
+    const text = await navigator.clipboard.readText();
+    input.value = text.slice(0, 5000);
+    update();
+    input.focus();
+  } catch (e) {
+    input.focus();
+    showPasteHint('Your browser blocked automatic paste. Press Ctrl+V (or Cmd+V) in the box instead.');
+  }
+});
+
+/* Example chips: fill the box with sample text. */
+document.querySelectorAll('.chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    input.value = chip.dataset.example;
+    update();
+    input.focus();
+  });
+});
+
+clearBtn.addEventListener('click', () => {
+  input.value = '';
+  update();
+  input.focus();
+});
+
+/* ---------- Dark mode ---------- */
+const themeToggle = document.getElementById('themeToggle');
+function applyTheme(theme){
+  document.documentElement.setAttribute('data-theme', theme);
+  themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+}
+const savedTheme = (() => { try { return localStorage.getItem('theme'); } catch(e){ return null; } })();
+const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+themeToggle.addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  try { localStorage.setItem('theme', next); } catch(e){}
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+update();
+</script>
 </body>
 </html>
