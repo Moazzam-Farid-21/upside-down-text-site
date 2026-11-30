@@ -64,7 +64,7 @@
   "headline": "How to Write Mirror Text (and Read It in a Mirror)",
   "description": "How mirror text works and how to test it against a real mirror.",
   "datePublished": "2026-09-25",
-  "dateModified": "2026-09-25",
+  "dateModified": "2026-11-28",
   "author": {"@type": "Organization", "name": "Upside Down Text Generator"},
   "publisher": {"@type": "Organization", "name": "Upside Down Text Generator"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://upsidedowntext.design/blog/how-to-write-mirror-text"}
@@ -88,7 +88,7 @@
   </nav>
   <h1 id="main">How to Write Mirror Text (and Read It in a Mirror)</h1>
   <p class="meta">Guide · 5 min read</p>
-  <p class="meta">By Upside Down Text Generator · Published September 25, 2026</p>
+  <p class="meta">By Upside Down Text Generator · Published September 25, 2026 · Updated November 28, 2026</p>
 
   <p>Mirror text has a much older history than most of the novelty text tricks online today — Leonardo da Vinci famously wrote most of his personal notebooks this way, and historians still debate whether it was to protect his ideas, a natural habit as a left-hander avoiding smudged ink, or simply a preference. The technique itself is straightforward: reflect the text horizontally, the way a mirror reflects anything in front of it.</p>
 
@@ -99,7 +99,11 @@
   <p>It's easy to conflate mirror text with upside-down text since both look "backward" at a glance, but they're built differently. Upside-down text rotates each letter a half-turn, the way a page looks if you spin it around. Mirror text instead reflects each letter left-to-right, the way your reflection looks if you stand in front of a mirror — your right hand appears on your reflection's left. A "b" mirrored looks like a "d"; a "b" rotated upside down looks like a "q". They can look similar for some letters and completely different for others, which is why testing the actual word matters more than trusting the general idea.</p>
 
   <h2>The honest limitation</h2>
-  <p>Unicode — the character standard every flipped-text tool relies on — was never designed with a full set of true mirror-image letters. A handful of characters have a genuinely close match (capital R mirrors convincingly into Я, for instance), but many letters simply don't have a proper mirrored twin in the character set, so a mirror-text generator has to leave those letters unchanged or substitute an approximation. This is a real constraint of the underlying character set, not a flaw specific to any one tool — every mirror-text generator online runs into the same wall.</p>
+  <p>Unicode — the character standard every flipped-text tool relies on — was never designed with a full set of true mirror-image letters. A handful of characters have a genuinely close match (capital R mirrors convincingly into Я, for instance), but many letters simply don't have a proper mirrored twin in the character set, so a mirror-text generator has to leave those letters unchanged or substitute an approximation. This is a limit of the underlying character set, and no generator can fully work around it.</p>
+
+  <h2>What this site's Mirror Text tab does</h2>
+  <p>The Mirror Text tab reverses the order of your text, as a real mirror does, and swaps letters for mirror-image lookalikes where Unicode has them. Fourteen lowercase letters are swapped (a, b, c, d, e, f, g, h, k, p, q, r, s, t), and among capitals only C, E, J, N, R and S change. Numbers are not mirrored, and everything else stays as typed. A few swaps, such as ʜ for h, are only close matches rather than exact reflections.</p>
+  <p>For example, "hello" becomes <strong>ollɘʜ</strong> and "Hello World" becomes <strong>blɿoW ollɘH</strong>. Letters that already look the same in a mirror, such as o, l and W, come out right, while capitals with no match, such as F or G, stay as typed.</p>
 
   <h2>How to actually test your mirror text</h2>
   <p>The fun of mirror text is holding it up to a real mirror and watching it resolve into readable words. Generate your line, then either hold your phone screen up to a mirror, or hold a printed version up to one — a bathroom mirror or a compact mirror both work fine. Because of the Unicode limitation above, don't expect perfect resolution on every letter; short words and names tend to read best, since there's less room for an imperfect letter to break the illusion.</p>

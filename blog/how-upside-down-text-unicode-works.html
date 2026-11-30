@@ -67,7 +67,7 @@
   "headline": "The Unicode Explanation for How Upside Down Text Works",
   "description": "A closer look at the Unicode characters behind upside-down text generators.",
   "datePublished": "2026-09-25",
-  "dateModified": "2026-09-25",
+  "dateModified": "2026-11-28",
   "author": {"@type": "Organization", "name": "Upside Down Text Generator"},
   "publisher": {"@type": "Organization", "name": "Upside Down Text Generator"},
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://upsidedowntext.design/blog/how-upside-down-text-unicode-works"}
@@ -91,7 +91,7 @@
   </nav>
   <h1 id="main">The Unicode Explanation for How Upside Down Text Works</h1>
   <p class="meta">Guide · 6 min read</p>
-  <p class="meta">By Upside Down Text Generator · Published September 25, 2026</p>
+  <p class="meta">By Upside Down Text Generator · Published September 25, 2026 · Updated November 28, 2026</p>
 
   <p>There's no upside-down "mode" that browsers or phones support — every flipped letter you see is a distinct, ordinary character that happens to have been designed to resemble another letter rotated 180°. Understanding where those characters come from explains both why the effect works and why it occasionally doesn't.</p>
 
@@ -103,10 +103,13 @@
   <p>Most lowercase flipped letters come from the International Phonetic Alphabet (IPA), the character set linguists use to represent the sounds of spoken language precisely. The IPA happens to include characters like ɐ, ǝ, and ɹ for specific vowel and consonant sounds — characters that, by coincidence of shape, look like rotated versions of a, e, and r. A flipped-text generator isn't inventing these shapes; it's borrowing existing Unicode code points that were designed for an entirely different purpose and happened to end up looking right for this one.</p>
 
   <h2>Borrowed from math and other symbol sets</h2>
-  <p>Capital letters are harder to fake this way, since IPA doesn't cover as many of them. Generators fall back on mathematical operator symbols and other technical blocks — the "for all" symbol (∀) doubles as an upside-down A, and the "there exists" symbol turns sideways for a rough E. These substitutions are visually close but not always exact, which is why flipped capitals sometimes look slightly different in style from the lowercase letters around them.</p>
+  <p>Capital letters are harder to fake this way, since IPA doesn't cover as many of them. Generators fall back on mathematical operator symbols and other technical blocks — the "for all" symbol (∀) doubles as an upside-down A, and the reversed E (Ǝ) from the Latin Extended block stands in for a capital E. These substitutions are visually close but not always exact, which is why flipped capitals sometimes look slightly different in style from the lowercase letters around them.</p>
 
-  <h2>Why it displays correctly almost everywhere</h2>
-  <p>Because every character used is a standard, decades-old part of the Unicode specification (not a custom font or an image), any device with reasonably current font support renders it correctly the same way it renders any other letter — copy, paste, resize, and search all work normally. The only failure case is a device whose installed font is missing the glyph for a specific character, which shows as a blank box instead of failing the whole line.</p>
+  <h2>Why it displays correctly in most apps</h2>
+  <p>Because every character used is a standard, long-established part of the Unicode specification (not a custom font or an image), any device with reasonably current font support renders it like any other letter, and copying, pasting and resizing work normally. Search is the exception: flipped characters are different characters, so a search for the normal spelling will not match them. The only failure case is a device whose installed font is missing the glyph for a specific character, which shows as a blank box instead of failing the whole line.</p>
+
+  <h2>What the mapping covers, and what it does not</h2>
+  <p>Every letter and digit has an entry in this site's mapping, but not every entry changes the character. Letters that look the same when turned around, such as o, s, x, z, H, I, N, O, S, X and Z, appear unchanged. B, D, K and 5 have no suitable Unicode character, so they also stay as typed. The numbers 2, 4 and 7 use lookalike symbols from other writing systems, and a few other characters are only approximate. Emoji, accented letters and scripts such as Arabic, Hindi and Chinese are passed through untouched. The <a href="/upside-down-alphabet">upside down alphabet chart</a> shows every character the tool produces.</p>
 
   <div class="cta">
     <strong>See it in action:</strong> type a sentence into <a href="/">the upside down text generator</a> and copy the result into a plain text editor — it's still just text, character for character.
