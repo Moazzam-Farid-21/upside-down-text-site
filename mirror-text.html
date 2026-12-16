@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirror Text Generator – Copy and Paste Mirrored Text</title>
+<meta name="description" content="Free mirror text generator. Type text and get a mirrored version to copy and paste into bios, messages and posts. No sign-up, runs in your browser.">
+<link rel="canonical" href="https://upsidedowntext.design/mirror-text">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Upside Down Text Generator">
+<meta property="og:title" content="Mirror Text Generator – Copy and Paste Mirrored Text">
+<meta property="og:description" content="Type text and get a mirrored version to copy and paste anywhere. Free, no sign-up.">
+<meta property="og:url" content="https://upsidedowntext.design/mirror-text">
+<meta property="og:image" content="https://upsidedowntext.design/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://upsidedowntext.design/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://upsidedowntext.design/"},{"@type":"ListItem","position":2,"name":"Mirror Text Generator","item":"https://upsidedowntext.design/mirror-text"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Mirror Text Generator","url":"https://upsidedowntext.design/mirror-text","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+  body{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;background:#f6f2e9;color:#1c1a1f;line-height:1.75;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 80px;}
+  h1{font-size:30px;line-height:1.2;}
+  h2{font-size:21px;margin-top:36px;}
+  a{color:#7a5216;}
+  p,li{color:#3a362f;max-width:64ch;}
+  .meta{color:#6b6455;font-size:13px;margin-bottom:28px;}
+  .cta{background:#ece5d6;border:1px solid #d8cfb9;padding:18px;border-radius:4px;margin:28px 0;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;margin:14px 0;}
+  .cell{background:#fff;border:1px solid #d8cfb9;border-radius:3px;padding:6px;text-align:center;}
+  .cell .norm{display:block;font-size:12px;color:#6b6455;}
+  .cell.same{background:#f1ede2;}
+  .cell-btn{font-size:22px;min-width:0;width:100%;padding:6px 0;margin-top:2px;}
+  .legend{font-size:13px;color:#6b6455;}
+  .sitenav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #d8cfb9;margin-bottom:8px;flex-wrap:wrap;gap:10px;}
+  .sitenav-brand{font-family:Georgia,serif;font-weight:bold;font-size:17px;color:#1c1a1f;letter-spacing:-0.01em;text-decoration:none;}
+  .sitenav-links{display:flex;gap:20px;flex-wrap:wrap;}
+  .sitenav-links a{font-size:14px;color:#6b6455;text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px;}
+  .sitenav-links a:hover{color:#7a5216;border-bottom-color:#7a5216;}
+  .sitenav-links a[aria-current="page"]{color:#1c1a1f;font-weight:bold;}
+  .breadcrumb{font-size:13px;color:#6b6455;margin:4px 0 12px;}
+  .breadcrumb span[aria-current]{color:#3a362f;}
+  .ad-zone{margin:32px 0;}
+  .ad-zone:empty{display:none;}
+  .related{margin-top:44px;padding-top:20px;border-top:1px solid #d8cfb9;}
+  .related h3{font-size:15px;color:#6b6455;margin:0 0 10px;text-transform:uppercase;letter-spacing:.04em;}
+  .related ul{list-style:none;padding:0;margin:0;}
+  .related li{margin-bottom:8px;}
+  a:focus-visible,button:focus-visible{outline:2px solid #7a5216;outline-offset:2px;}
+  .skip-link{position:absolute;left:-9999px;top:0;background:#c98a2c;color:#1c1a1f;padding:10px 16px;z-index:100;border-radius:0 0 4px 0;font-size:14px;}
+  .skip-link:focus{left:0;}
+  footer{margin-top:60px;padding-top:20px;border-top:1px solid #d8cfb9;font-size:13px;color:#6b6455;}
+  .phrase{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid #d8cfb9;border-radius:3px;padding:10px 14px;margin-bottom:10px;}
+  .phrase .flipped{font-size:19px;display:block;word-break:break-word;color:#1c1a1f;}
+  .phrase .orig{font-size:12px;color:#6b6455;display:block;margin-top:2px;}
+  .copy-btn{font-family:inherit;font-size:13px;font-weight:600;background:#c98a2c;color:#1c1a1f;border:none;padding:8px 14px;border-radius:3px;cursor:pointer;flex-shrink:0;min-width:72px;}
+  .copy-btn:hover{filter:brightness(.92);}
+  .copy-btn.just-copied,.copy-btn.just-copied:disabled{background:#3a7a4a;color:#fff;opacity:1;}
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+  table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #d8cfb9;}
+  th{color:#6b6455;font-weight:normal;font-size:13px;}
+  pre{background:#fff;border:1px solid #d8cfb9;border-radius:3px;padding:12px 14px;overflow-x:auto;font-size:14px;}
+
+  textarea{width:100%;box-sizing:border-box;font-family:inherit;font-size:17px;padding:12px;border:1px solid #d8cfb9;border-radius:4px;background:#fff;color:#1c1a1f;}
+  .result{background:#fff;border:1px solid #d8cfb9;border-radius:4px;padding:16px;font-size:22px;min-height:34px;word-break:break-word;margin:12px 0;}
+  label{font-size:13px;color:#6b6455;display:block;margin:18px 0 6px;}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="wrap">
+  <nav class="sitenav">
+    <a href="/" class="sitenav-brand">Upside Down Text</a>
+    <div class="sitenav-links">
+      <a href="/">Tool</a>
+      <a href="/blog/">Guides</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">→</span> <span aria-current="page">Mirror Text Generator</span></nav>
+  <h1 id="main">Mirror Text Generator</h1>
+  <p>Type or paste your text and get a mirrored version instantly, ready to copy and paste into a bio, caption, message or post. It is free, needs no sign-up, and everything runs in your browser — your text is not sent anywhere.</p>
+
+  <label for="mirror-input">Type your text</label>
+  <textarea id="mirror-input" rows="3" placeholder="Type here, for example: hello">hello</textarea>
+  <label>Mirrored text</label>
+  <div class="result" id="mirror-result" aria-live="polite"></div>
+  <button class="copy-btn" id="mirror-copy" type="button">Copy</button>
+
+  <h2>How mirror text works</h2>
+  <p>Mirror text is not a font and nothing needs to be installed. The generator swaps each letter for a Unicode character that looks like its mirror image, then reverses the order of the characters, the same way a real mirror flips a whole line left to right. So “hello” becomes <strong>ollɘʜ</strong> and “good morning” becomes <strong>ǫninɿom booǫ</strong>.</p>
+  <p>Because it is built from lookalike characters, the result pastes into Instagram, TikTok, WhatsApp, Discord and most other apps as ordinary text. If an app shows empty boxes instead of letters, its font cannot draw some of these characters — see <a href="/blog/upside-down-text-boxes-not-showing">why flipped text shows boxes instead of letters</a>.</p>
+
+  <h2>What mirror text can and cannot do</h2>
+  <ul>
+    <li>Fourteen lowercase letters (a, b, c, d, e, f, g, h, k, p, q, r, s, t) swap for mirror-image lookalikes, and a few of those are approximate.</li>
+    <li>Among capitals only C, E, J, N, R and S change. Numbers are not mirrored.</li>
+    <li>Letters with no mirror twin stay as typed, so mirror text works best on short lowercase words and names.</li>
+    <li>Emoji and non-Latin scripts such as Arabic or Hindi pass through unchanged, although their order is reversed.</li>
+  </ul>
+  <p>For the full explanation, read <a href="/blog/how-to-write-mirror-text">how to write mirror text</a> and <a href="/blog/upside-down-vs-mirrored-text">upside down text vs. mirrored text</a>.</p>
+
+  <h2>Mirror text or upside down text?</h2>
+  <p>A mirror flips left and right; turning a page upside down flips top and bottom as well. If you want the classic flipped look instead, use the <a href="/">upside down text generator</a>, or copy single characters from the <a href="/upside-down-alphabet">upside down alphabet chart</a>. To type flipped text on any device, see <a href="/how-to-type-upside-down">how to type upside down</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+  <h3>Can I use mirror text in a username?</h3>
+  <p>Often in a display name, but permanent usernames and handles are usually limited to basic letters, numbers, periods and underscores. Rules differ by app, so check the app's current rules first.</p>
+  <h3>Is my text stored or sent anywhere?</h3>
+  <p>No. The conversion happens in your browser. See the <a href="/privacy">privacy policy</a> for details.</p>
+
+  <div class="related">
+    <h3>Related</h3>
+    <ul>
+      <li><a href="/">Upside down text generator</a></li>
+      <li><a href="/upside-down-alphabet">Upside down alphabet chart</a></li>
+      <li><a href="/how-to-type-upside-down">How to type upside down</a></li>
+      <li><a href="/blog/how-to-write-mirror-text">How to write mirror text</a></li>
+    </ul>
+  </div>
+
+  <footer>© <span id="year"></span> Upside Down Text Generator · <a href="/">Home</a> · <a href="/blog/">Guides</a> · <a href="/about">About</a> · <a href="/upside-down-alphabet">Alphabet</a> · <a href="/how-to-type-upside-down">How to type</a> · <a href="/mirror-text">Mirror text</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a> · <a href="/contact">Contact</a></footer>
+</div>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const mirrorMap = {
+  a:'ɒ', b:'d', c:'ɔ', d:'b', e:'ɘ', f:'ʇ', g:'ǫ', h:'ʜ', i:'i', j:'j',
+  k:'ʞ', l:'l', m:'m', n:'n', o:'o', p:'q', q:'p', r:'ɿ', s:'ƨ', t:'ƚ',
+  u:'u', v:'v', w:'w', x:'x', y:'y', z:'z',
+  C:'Ɔ', E:'Ǝ', J:'Ⴑ', N:'И', R:'Я', S:'Ƨ',
+  '(' : ')', ')' : '(', '[' : ']', ']' : '[', '{' : '}', '}' : '{',
+  '<' : '>', '>' : '<', '/' : '\\', '\\' : '/'
+};
+function chars(str){
+  if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+    return Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(str), s => s.segment);
+  }
+  return Array.from(str);
+}
+const input = document.getElementById('mirror-input');
+const result = document.getElementById('mirror-result');
+const copyBtn = document.getElementById('mirror-copy');
+function update(){
+  result.textContent = chars(input.value).reverse().map(ch => mirrorMap[ch] !== undefined ? mirrorMap[ch] : ch).join('');
+}
+input.addEventListener('input', update);
+update();
+copyBtn.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(result.textContent); } catch(e) {}
+  copyBtn.textContent = 'Copied';
+  setTimeout(() => copyBtn.textContent = 'Copy', 1500);
+});
+</script>
+</body>
+</html>
